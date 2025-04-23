@@ -1,5 +1,3 @@
-# Cameras
-
 Derpy supports the following cameras:
 - CRED2
 
