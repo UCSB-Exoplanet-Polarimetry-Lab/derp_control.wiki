@@ -61,6 +61,23 @@ This example returns a cube of images of shape [`num_images`, `single_image.shap
 - `take_std_image` : Take a cube of data and compute the standard deviation across the `num_images` axis
 - `take_image` : Take a single image
 
+# Integration time and Frame rate
+The First Light SDK resets the integration time whenever the frame rate is adjusted, such that the integration time is maximized given the desired frame rate. In other words, when the following is run
+
+```python
+cam.fps = 10
+```
+
+This sets the `cam.tint` to `1 / cam.fps`. If you wish to maintain your integration time, but change your frame rate, consider using the following:
+
+```python
+integration_time = cam.tint
+cam.fps = 10
+cam.tint = integration_time
+```
+
+# Closing the Camera Connection
+
 An important step in using the camera is closing the connection (so that it doesn't get in a stuck state), so at the conclusion of every experiment, please run
 
 ```python
