@@ -3,6 +3,8 @@ Derpy supports the following cameras:
 
 cameras are added as needed for investigations. Our work thus far has only necessitated the CRED2.
 
+
+# Connecting to a camera
 To connect to the camera, begin by connecting the CRED2 to the power supply. Next, we initialize the camera object by running the following block of code:
 
 ```python
@@ -44,6 +46,7 @@ plt.show()
 
 ```
 
+# Taking images
 To take images, we have a variety of methods accessible through the `CRED2` object. The primary interface is through `take_many_images()`, as shown in the example below
 
 ```python
@@ -66,3 +69,5 @@ cam.close()
 
 This will also stop the cooling - causing the sensor to warm up again. 
 
+# Troubleshooting
+If you see an error - it is possible that the camera is in a stuck state. First - re-start your python kernel (if running in an IPython notebook) and try re-connecting. If this does not work, ensure that no other software is connected to the camera. If this does not work, power cycle the camera.
