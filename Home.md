@@ -12,3 +12,14 @@ Contributors: Jaren N. Ashcraft, Courtney Duong, William Melby, Rebecca Zhang, A
 - `NKT_laser_control`, written by William Melby (former UCSB undergrad now UA Ph.D. student) to control the SuperK laser
 
 `derpy`'s data reduction routines are also dependent on `katsu`, which is included in the requirements and installed with `derpy`.
+
+# Installation
+`derpy` can be built from source using the following
+
+```bash
+git clone https://github.com/UCSB-Exoplanet-Polarimetry-Lab/derp_control
+cd derp_control
+pip install -e .
+```
+
+This installs `derpy` in edit mode, so any changes made to the files after installation are seen by your python path.
