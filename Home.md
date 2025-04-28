@@ -17,6 +17,10 @@ Contributors: Jaren N. Ashcraft, Courtney Duong, William Melby, Rebecca Zhang, A
 `derpy` can be built from source using the following
 
 ```bash
+# optional, created new conda environment
+# where the name is your_env_name, and 3.X is your python version
+conda create -n your_env_name python==3.X
+
 git clone https://github.com/UCSB-Exoplanet-Polarimetry-Lab/derp_control
 cd derp_control
 pip install -e .
