@@ -13,4 +13,7 @@ In this system, the photodiode collects information about laser power output, wh
 4. **Find your Device's VISA String**: This can be done using the pyvisa package. A simple script like the one below can return the VISA string. I recommend connecting your power meter to a laptop or some other device not already connected to devices with their own VISA strings. This way, the script will only return the power meter VISA string.
 <img width="411" height="164" alt="image" src="https://github.com/user-attachments/assets/5e000243-f9c4-48af-bc64-7efc8f5d9ccb" />
 
-5. **Check for Python Control via 'photodiode_class.py'**: Open the 'photodiode_class.py' file and change the VISA string; the one currently there is for our power meter (recall these VISAs are device specific). This file contains a class called OPM (Optical Power Monitor). With the correct VISA pasted, you should be able to initiate an instance of this class. Most of the methods for OPM are currently under construction; derpy currently only uses the _get_reading()_ function
+5. **Check for Python Control via 'photodiode_class.py'**: Open the 'photodiode_class.py' file and change the VISA string; the one currently there is for our power meter (recall these VISAs are device specific). This file contains a class called OPM (Optical Power Monitor). With the correct VISA pasted, you should be able to initiate an instance of this class. Most of the methods for OPM are currently under construction; derpy currently only uses the _get_reading()_ function.
+
+Your Photodiode and Optical Power Meter are now ready for use on bench!
+
