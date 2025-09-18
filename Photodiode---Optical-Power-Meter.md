@@ -8,7 +8,8 @@ In this system, the photodiode collects information about laser power output, wh
 
 2. **Install Pylablib & Download NI-VISA Drivers**: To enable pythonic control, we will use the [PyLabLib](https://pylablib.readthedocs.io/en/stable/install.html) package which connects to the power meter via Visa. Download the [National Instruments VISA](https://www.ni.com/en/support/downloads/drivers/download.ni-visa.html#570633) software/drivers. Your power meter has a single VISA string intrinsic to the device; this string will not change if you connect the power meter to a different computer. 
 
-3. **Find your Device's VISA String**: This can be done using the pyvisa package. I recommend connecting your power meter to a laptop or some other device not already connected to devices with their own VISA strings. A simple script like the one below can return the VISA string:
+3. **Find your Device's VISA String**: This can be done using the pyvisa package. A simple script like the one below can return the VISA string:
 <img width="411" height="164" alt="image" src="https://github.com/user-attachments/assets/5e000243-f9c4-48af-bc64-7efc8f5d9ccb" />
+I recommend connecting your power meter to a laptop or some other device not already connected to devices with their own VISA strings. This way, the script will only return the power meter VISA string.
 
-4. 
+4. Check for Python Control via 
