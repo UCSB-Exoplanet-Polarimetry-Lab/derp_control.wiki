@@ -8,7 +8,9 @@ In this system, the photodiode collects information about laser power output, wh
 
 2. **Install Pylablib & Download NI-VISA Drivers**: To enable pythonic control, we will use the [PyLabLib](https://pylablib.readthedocs.io/en/stable/install.html) package which connects to the power meter via Visa. Download the [National Instruments VISA](https://www.ni.com/en/support/downloads/drivers/download.ni-visa.html#570633) software/drivers. Your power meter has a single VISA string intrinsic to the device; this string will not change if you connect the power meter to a different computer. 
 
-3. **Find your Device's VISA String**: This can be done using the pyvisa package. A simple script like the one below can return the VISA string. I recommend connecting your power meter to a laptop or some other device not already connected to devices with their own VISA strings. This way, the script will only return the power meter VISA string.
+3. **Switch your Power Meter's Drivers to NI-VISA**: This will be done in the Thorlabs software. First, connect your device to the Thorlabs software. On the top of the page, find the **Help** tab. Next, select **Tools** with the gear icon on the left side of the screen. Under **External**, open the **Driver Switcher**. You will need to **Restart as Admin**. 
+
+4. **Find your Device's VISA String**: This can be done using the pyvisa package. A simple script like the one below can return the VISA string. I recommend connecting your power meter to a laptop or some other device not already connected to devices with their own VISA strings. This way, the script will only return the power meter VISA string.
 <img width="411" height="164" alt="image" src="https://github.com/user-attachments/assets/5e000243-f9c4-48af-bc64-7efc8f5d9ccb" />
 
-4. **Check for Python Control via 'photodiode_class.py'**: 
+5. **Check for Python Control via 'photodiode_class.py'**: 
