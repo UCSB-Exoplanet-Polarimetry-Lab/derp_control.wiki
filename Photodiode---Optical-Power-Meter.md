@@ -17,3 +17,6 @@ In this system, the photodiode collects information about laser power output, wh
 
 Your Photodiode and Optical Power Meter are now ready for use on bench!
 
+# On-Bench Setup
+
+Our DRRP feeds light to the photodiode via a 70/30 beam splitter. We place the beam splitter directly after the collimator, making the path from laser source to photodiode as short as possible. Our data reduction pipeline is agnostic to the percentage of light handed to the photodiode, so any non-polarizing beam splitter will work. Before building your DRRP, consider that the photodiode and power meter need to be able to connect to your computer via usb. Otherwise, there are no restrictions on where you house the power meter. 
