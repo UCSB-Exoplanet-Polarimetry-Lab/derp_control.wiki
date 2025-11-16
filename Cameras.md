@@ -1,5 +1,6 @@
 Derpy supports the following cameras:
 - CRED2
+- ZWO-ASI585MC/MM Pro
 
 cameras are added as needed for investigations. Our work thus far has only necessitated the CRED2.
 
@@ -46,8 +47,31 @@ plt.show()
 
 ```
 
+For the ZWO, we connect and initialize the camera similarly, except that we specify the `camera_index`, `conversion_gain`, and `bit_depth` parameters.
+
+```python
+import derpy
+
+TARGET_TEMPERATURE = -40     # celcius
+FPS                = 10     # frames per second
+INTEGRATION_TIME   = 10       # milliseconds
+TEMP_TOLERANCE     = 0.5     # celius
+CONVERSION_GAIN    = 0     
+BIT_DEPTH          = 16      # 8 or 16 bit
+
+cam = derpy.ZWOASI(
+    camera_index=0,
+    fps=FPS,
+    tint=INTEGRATION_TIME,
+    conversion_gain=CONVERSION_GAIN,
+    set_temperature=TARGET_TEMPERATURE,
+    temp_tolerance=TEMP_TOLERANCE,
+    bit_depth=BIT_DEPTH
+)
+```
+
 # Taking images
-To take images, we have a variety of methods accessible through the `CRED2` object. The primary interface is through `take_many_images()`, as shown in the example below
+To take images, we have a variety of methods accessible through the `CRED2` and `ZWOASI` objects. The primary interface is through `take_many_images()`, as shown in the example below
 
 ```python
 image_cube = cam.take_many_images(num_images=10,
